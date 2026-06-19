@@ -1,0 +1,25 @@
+name: Validate
+on: [push, pull_request]
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check README exists
+        run: test -f README.md && echo "✓ README.md found"
+      - name: Check plugin.json exists
+        run: test -f .claude-plugin/plugin.json && echo "✓ plugin.json found"
+      - name: Check social preview exists
+        run: test -f assets/social-preview.svg && echo "✓ social preview found"
+      - name: Check SKILL.md exists
+        run: |
+          if find skills -name "SKILL.md" 2>/dev/null | grep -q .; then
+            echo "✓ SKILL.md found"
+          else
+            echo "✗ SKILL.md missing" && exit 1
+          fi
+      - name: Lint JSON files
+        run: |
+          for f in $(find . -name "*.json" -not -path "*/node_modules/*"); do
+            python3 -c "import json,sys; json.load(open('$f'))" && echo "✓ $f valid" || exit 1
+          done

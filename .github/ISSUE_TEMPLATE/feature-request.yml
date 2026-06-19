@@ -1,0 +1,25 @@
+name: Feature Request
+description: Suggest an improvement to github-growth-kit
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem does this solve?
+      description: What's missing or painful about the current skill behavior?
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed solution
+      description: Before/after showing the improvement in issue output or behavior
+    validations:
+      required: true
+  - type: textarea
+    id: test
+    attributes:
+      label: How to verify it works
+      description: What repo would you test it on? What should the output look like?
+    validations:
+      required: true

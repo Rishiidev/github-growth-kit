@@ -1,0 +1,19 @@
+{
+  "name": "github-growth-kit",
+  "owner": {
+    "name": "Rishiidev",
+    "url": "https://github.com/Rishiidev"
+  },
+  "metadata": {
+    "description": "Create 7 community-building GitHub issues and auto-reply to contributors",
+    "version": "1.0.0",
+    "repository": "https://github.com/Rishiidev/github-growth-kit"
+  },
+  "plugins": [
+    {
+      "name": "github-growth-kit",
+      "description": "Reads your repo README and existing issues, then creates 7 tailored community-building issues covering demo recording, show-and-tell, star milestones, awesome-list submissions, articles, feature requests, and contributor recognition. Also replies to contributor comments with welcoming, actionable guidance. Triggers: 'community issues', 'grow my github community', 'add community issues'. Works in Claude Code, Cowork, and Claude.ai.",
+      "source": "./"
+    }
+  ]
+}

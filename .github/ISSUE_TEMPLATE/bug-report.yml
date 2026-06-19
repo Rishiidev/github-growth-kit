@@ -1,0 +1,30 @@
+name: Bug Report
+description: The skill produced wrong output or failed to activate
+labels: ["bug"]
+body:
+  - type: textarea
+    id: trigger
+    attributes:
+      label: How to reproduce
+      description: What repo did you run it on? What trigger phrase did you use?
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      description: What should the issues have looked like?
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+      description: What came out instead? Paste the issue titles/bodies if possible.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      placeholder: "1.0.0"

@@ -1,0 +1,10 @@
+{
+  "name": "github-growth-kit",
+  "description": "Create 7 community-building GitHub issues and auto-reply to contributors",
+  "version": "1.0.0",
+  "author": { "name": "Rishiidev" },
+  "homepage": "https://Rishiidev.github.io/github-growth-kit",
+  "repository": "https://github.com/Rishiidev/github-growth-kit",
+  "license": "MIT",
+  "skills": "./skills"
+}
